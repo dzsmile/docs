@@ -93,12 +93,37 @@
               }
             }
           },
+          "default": {
+            "description": "default response",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/TransferDetailsRespVo"
+                }
+              }
+            }
+          },
           "200": {
             "description": "Operation Successful",
             "content": {
               "*/*": {
                 "schema": {
                   "$ref": "#/components/schemas/TransferDetailsRespVo"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
                 }
               }
             }
@@ -120,31 +145,6 @@
           },
           "401": {
             "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "default": {
-            "description": "default response",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/TransferDetailsRespVo"
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
             "content": {
               "application/json": {
                 "example": {
@@ -254,6 +254,21 @@
               }
             }
           },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
+                }
+              }
+            }
+          },
           "403": {
             "description": "Forbidden (No Permission)",
             "content": {
@@ -271,21 +286,6 @@
           },
           "401": {
             "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
             "content": {
               "application/json": {
                 "example": {
@@ -385,6 +385,21 @@
               }
             }
           },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
+                }
+              }
+            }
+          },
           "403": {
             "description": "Forbidden (No Permission)",
             "content": {
@@ -402,21 +417,6 @@
           },
           "401": {
             "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
             "content": {
               "application/json": {
                 "example": {
@@ -518,6 +518,21 @@
               }
             }
           },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
+                }
+              }
+            }
+          },
           "403": {
             "description": "Forbidden (No Permission)",
             "content": {
@@ -535,21 +550,6 @@
           },
           "401": {
             "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
             "content": {
               "application/json": {
                 "example": {
@@ -651,6 +651,21 @@
               }
             }
           },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
+                }
+              }
+            }
+          },
           "403": {
             "description": "Forbidden (No Permission)",
             "content": {
@@ -668,21 +683,6 @@
           },
           "401": {
             "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
             "content": {
               "application/json": {
                 "example": {
@@ -784,6 +784,21 @@
               }
             }
           },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
+                }
+              }
+            }
+          },
           "403": {
             "description": "Forbidden (No Permission)",
             "content": {
@@ -801,21 +816,6 @@
           },
           "401": {
             "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
             "content": {
               "application/json": {
                 "example": {
@@ -947,6 +947,21 @@
               }
             }
           },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
+                }
+              }
+            }
+          },
           "403": {
             "description": "Forbidden (No Permission)",
             "content": {
@@ -964,21 +979,6 @@
           },
           "401": {
             "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
             "content": {
               "application/json": {
                 "example": {
@@ -1080,6 +1080,31 @@
               }
             }
           },
+          "default": {
+            "description": "default response",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/DepositDetailsRespVo"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
+                }
+              }
+            }
+          },
           "403": {
             "description": "Forbidden (No Permission)",
             "content": {
@@ -1106,31 +1131,6 @@
                       "code": "<string>"
                     }
                   ]
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "default": {
-            "description": "default response",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/DepositDetailsRespVo"
                 }
               }
             }
@@ -1231,6 +1231,21 @@
               }
             }
           },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
+                }
+              }
+            }
+          },
           "403": {
             "description": "Forbidden (No Permission)",
             "content": {
@@ -1248,21 +1263,6 @@
           },
           "401": {
             "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
             "content": {
               "application/json": {
                 "example": {
@@ -1362,6 +1362,21 @@
               }
             }
           },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
+                }
+              }
+            }
+          },
           "403": {
             "description": "Forbidden (No Permission)",
             "content": {
@@ -1379,21 +1394,6 @@
           },
           "401": {
             "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
             "content": {
               "application/json": {
                 "example": {
@@ -1495,6 +1495,21 @@
               }
             }
           },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
+                }
+              }
+            }
+          },
           "403": {
             "description": "Forbidden (No Permission)",
             "content": {
@@ -1512,21 +1527,6 @@
           },
           "401": {
             "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
             "content": {
               "application/json": {
                 "example": {
@@ -1687,6 +1687,21 @@
               }
             }
           },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
+                }
+              }
+            }
+          },
           "403": {
             "description": "Forbidden (No Permission)",
             "content": {
@@ -1704,21 +1719,6 @@
           },
           "401": {
             "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
             "content": {
               "application/json": {
                 "example": {
@@ -1833,6 +1833,21 @@
               }
             }
           },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
+                }
+              }
+            }
+          },
           "403": {
             "description": "Forbidden (No Permission)",
             "content": {
@@ -1850,21 +1865,6 @@
           },
           "401": {
             "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
             "content": {
               "application/json": {
                 "example": {
@@ -1984,6 +1984,21 @@
               }
             }
           },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
+                }
+              }
+            }
+          },
           "403": {
             "description": "Forbidden (No Permission)",
             "content": {
@@ -2001,21 +2016,6 @@
           },
           "401": {
             "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
             "content": {
               "application/json": {
                 "example": {
@@ -2125,6 +2125,21 @@
               }
             }
           },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
+                }
+              }
+            }
+          },
           "403": {
             "description": "Forbidden (No Permission)",
             "content": {
@@ -2142,21 +2157,6 @@
           },
           "401": {
             "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
             "content": {
               "application/json": {
                 "example": {
@@ -2264,6 +2264,21 @@
               }
             }
           },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
+                }
+              }
+            }
+          },
           "403": {
             "description": "Forbidden (No Permission)",
             "content": {
@@ -2281,21 +2296,6 @@
           },
           "401": {
             "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
             "content": {
               "application/json": {
                 "example": {
@@ -2405,6 +2405,21 @@
               }
             }
           },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
+                }
+              }
+            }
+          },
           "403": {
             "description": "Forbidden (No Permission)",
             "content": {
@@ -2422,21 +2437,6 @@
           },
           "401": {
             "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
             "content": {
               "application/json": {
                 "example": {
@@ -2546,6 +2546,21 @@
               }
             }
           },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
+                }
+              }
+            }
+          },
           "403": {
             "description": "Forbidden (No Permission)",
             "content": {
@@ -2563,21 +2578,6 @@
           },
           "401": {
             "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
             "content": {
               "application/json": {
                 "example": {
@@ -2670,6 +2670,21 @@
           "200": {
             "description": "Operation Successful"
           },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
+                }
+              }
+            }
+          },
           "403": {
             "description": "Forbidden (No Permission)",
             "content": {
@@ -2687,21 +2702,6 @@
           },
           "401": {
             "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
             "content": {
               "application/json": {
                 "example": {
@@ -2811,6 +2811,21 @@
               }
             }
           },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
+                }
+              }
+            }
+          },
           "403": {
             "description": "Forbidden (No Permission)",
             "content": {
@@ -2828,21 +2843,6 @@
           },
           "401": {
             "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
             "content": {
               "application/json": {
                 "example": {
@@ -2937,6 +2937,21 @@
               }
             }
           },
+          "404": {
+            "description": "Not Found",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
+                }
+              }
+            }
+          },
           "403": {
             "description": "Forbidden (No Permission)",
             "content": {
@@ -2954,21 +2969,6 @@
           },
           "401": {
             "description": "Unauthorized",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "404": {
-            "description": "Not Found",
             "content": {
               "application/json": {
                 "example": {
@@ -3040,8 +3040,9 @@
           "bank_name": {
             "maxLength": 128,
             "minLength": 2,
+            "pattern": "^[A-Za-z0-9 ,.()-]*$",
             "type": "string",
-            "description": "Bank Name",
+            "description": "Bank Name. Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, and hyphens (-).",
             "example": "JPMorgan Chase"
           },
           "network": {
@@ -3061,8 +3062,9 @@
           "account_name": {
             "maxLength": 128,
             "minLength": 2,
+            "pattern": "^[A-Za-z0-9 ,.()/&-]*$",
             "type": "string",
-            "description": "Account Name"
+            "description": "Account Name. Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, slashes (/), ampersands (&), and hyphens (-)."
           },
           "account_number": {
             "maxLength": 64,
@@ -3246,8 +3248,9 @@
           "business_name_english": {
             "maxLength": 225,
             "minLength": 0,
+            "pattern": "^[A-Za-z0-9 ,.()/&-]*$",
             "type": "string",
-            "description": "Business Name (English)"
+            "description": "Business Name (English). Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, slashes (/), ampersands (&), and hyphens (-)."
           },
           "business_type": {
             "pattern": "^(Limited Liability Company|Corporation|Partnership|Sole Proprietorship)$",
@@ -3298,20 +3301,23 @@
           "registration_address_line1": {
             "maxLength": 50,
             "minLength": 0,
+            "pattern": "^[A-Za-z0-9 ,.()-]*$",
             "type": "string",
-            "description": "Registration Address Line 1"
+            "description": "Registration Address Line 1. Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, and hyphens (-)."
           },
           "registration_address_city": {
             "maxLength": 64,
             "minLength": 0,
+            "pattern": "^[A-Za-z0-9 ,.()-]*$",
             "type": "string",
-            "description": "Registration Address City"
+            "description": "Registration Address City. Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, and hyphens (-)."
           },
           "registration_address_state": {
             "maxLength": 64,
             "minLength": 0,
+            "pattern": "^[A-Za-z0-9 ,.()-]*$",
             "type": "string",
-            "description": "Registration Address State"
+            "description": "Registration Address State. Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, and hyphens (-)."
           },
           "registration_address_postcode": {
             "maxLength": 10,
@@ -3358,8 +3364,9 @@
           "business_name": {
             "maxLength": 128,
             "minLength": 2,
+            "pattern": "^[A-Za-z0-9 ,.()/&-]*$",
             "type": "string",
-            "description": "Business Name"
+            "description": "Business Name. Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, slashes (/), ampersands (&), and hyphens (-)."
           },
           "business_type": {
             "pattern": "^(Business|Individual)$",
@@ -3458,8 +3465,9 @@
           "notes": {
             "maxLength": 255,
             "minLength": 0,
+            "pattern": "^[A-Za-z0-9 ,.()-]*$",
             "type": "string",
-            "description": "Notes"
+            "description": "Notes. Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, and hyphens (-)."
           },
           "customer_id": {
             "maxLength": 64,
@@ -3497,26 +3505,30 @@
           "address_line_1": {
             "maxLength": 255,
             "minLength": 0,
+            "pattern": "^[A-Za-z0-9 ,.()-]*$",
             "type": "string",
-            "description": "Address Line 1"
+            "description": "Address Line 1. Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, and hyphens (-)."
           },
           "address_line_2": {
             "maxLength": 255,
             "minLength": 0,
+            "pattern": "^[A-Za-z0-9 ,.()-]*$",
             "type": "string",
-            "description": "Address Line 2"
+            "description": "Address Line 2. Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, and hyphens (-)."
           },
           "city": {
             "maxLength": 64,
             "minLength": 0,
+            "pattern": "^[A-Za-z0-9 ,.()-]*$",
             "type": "string",
-            "description": "City"
+            "description": "City. Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, and hyphens (-)."
           },
           "state": {
             "maxLength": 64,
             "minLength": 0,
+            "pattern": "^[A-Za-z0-9 ,.()-]*$",
             "type": "string",
-            "description": "State/Province"
+            "description": "State/Province. Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, and hyphens (-)."
           },
           "post_code": {
             "maxLength": 16,
@@ -4098,6 +4110,10 @@
         ],
         "type": "object",
         "properties": {
+          "refundedAt": {
+            "type": "string",
+            "format": "date-time"
+          },
           "transaction_type": {
             "type": "string",
             "description": "Transaction Type",
@@ -4129,28 +4145,8 @@
             "enum": [
               "pending",
               "completed",
-              "failed",
-              "returned"
+              "failed"
             ]
-          },
-          "refund_order_id": {
-            "type": "string"
-          },
-          "refund_amount": {
-            "type": "number"
-          },
-          "refund_currency": {
-            "type": "string"
-          },
-          "refund_reason": {
-            "type": "string"
-          },
-          "refund_status": {
-            "type": "string"
-          },
-          "refunded_at": {
-            "type": "string",
-            "format": "date-time"
           },
           "customer_id": {
             "type": "string",
@@ -4219,8 +4215,9 @@
           "business_name": {
             "maxLength": 128,
             "minLength": 2,
+            "pattern": "^[A-Za-z0-9 ,.()/&-]*$",
             "type": "string",
-            "description": "Business Name"
+            "description": "Business Name. Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, slashes (/), ampersands (&), and hyphens (-)."
           },
           "business_type": {
             "pattern": "^(Business|Individual)$",
@@ -4301,8 +4298,9 @@
           "business_name": {
             "maxLength": 128,
             "minLength": 2,
+            "pattern": "^[A-Za-z0-9 ,.()/&-]*$",
             "type": "string",
-            "description": "Business Name"
+            "description": "Business Name. Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, slashes (/), ampersands (&), and hyphens (-)."
           },
           "business_type": {
             "pattern": "^(Business|Individual)$",
@@ -4548,12 +4546,13 @@
             ]
           },
           "network": {
-            "pattern": "^RTGS$",
+            "pattern": "^(RTGS|SWIFT)$",
             "type": "string",
             "description": "Payout network",
             "example": "RTGS",
             "enum": [
-              "RTGS"
+              "RTGS",
+              "SWIFT"
             ]
           }
         },
@@ -4809,8 +4808,9 @@
           "goods_service_description": {
             "maxLength": 255,
             "minLength": 0,
+            "pattern": "^[A-Za-z0-9 ,.()-]*$",
             "type": "string",
-            "description": "Goods Service Description"
+            "description": "Goods Service Description. Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, and hyphens (-)."
           },
           "industry_category_code": {
             "maxLength": 10,
@@ -4872,8 +4872,9 @@
           "business_name_english": {
             "maxLength": 225,
             "minLength": 0,
+            "pattern": "^[A-Za-z0-9 ,.()/&-]*$",
             "type": "string",
-            "description": "Business Name (English)"
+            "description": "Business Name (English). Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, slashes (/), ampersands (&), and hyphens (-)."
           },
           "business_type": {
             "pattern": "^(Limited Liability Company|Corporation|Partnership|Sole Proprietorship)$",
@@ -4954,8 +4955,9 @@
           "first_name_english": {
             "maxLength": 64,
             "minLength": 0,
+            "pattern": "^[A-Za-z0-9 ,.()-]*$",
             "type": "string",
-            "description": "First Name (English)"
+            "description": "First Name (English). Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, and hyphens (-)."
           },
           "last_name": {
             "maxLength": 64,
@@ -4966,8 +4968,9 @@
           "last_name_english": {
             "maxLength": 64,
             "minLength": 0,
+            "pattern": "^[A-Za-z0-9 ,.()-]*$",
             "type": "string",
-            "description": "Last Name (English)"
+            "description": "Last Name (English). Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, and hyphens (-)."
           },
           "birth_date": {
             "type": "string",
@@ -5072,14 +5075,16 @@
           "residential_address_line1": {
             "maxLength": 255,
             "minLength": 0,
+            "pattern": "^[A-Za-z0-9 ,.()-]*$",
             "type": "string",
-            "description": "Address line 1"
+            "description": "Address line 1. Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, and hyphens (-)."
           },
           "residential_address_city": {
             "maxLength": 64,
             "minLength": 0,
+            "pattern": "^[A-Za-z0-9 ,.()-]*$",
             "type": "string",
-            "description": "City"
+            "description": "City. Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, and hyphens (-)."
           },
           "residential_address_postcode": {
             "maxLength": 16,
@@ -5098,8 +5103,9 @@
           "residential_address_state": {
             "maxLength": 64,
             "minLength": 0,
+            "pattern": "^[A-Za-z0-9 ,.()-]*$",
             "type": "string",
-            "description": "State/Province"
+            "description": "State/Province. Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, and hyphens (-)."
           }
         },
         "description": "Residential Address Section"
@@ -5136,20 +5142,23 @@
           "registration_address_line1": {
             "maxLength": 50,
             "minLength": 0,
+            "pattern": "^[A-Za-z0-9 ,.()-]*$",
             "type": "string",
-            "description": "Registration Address Line 1"
+            "description": "Registration Address Line 1. Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, and hyphens (-)."
           },
           "registration_address_city": {
             "maxLength": 64,
             "minLength": 0,
+            "pattern": "^[A-Za-z0-9 ,.()-]*$",
             "type": "string",
-            "description": "Registration Address City"
+            "description": "Registration Address City. Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, and hyphens (-)."
           },
           "registration_address_state": {
             "maxLength": 64,
             "minLength": 0,
+            "pattern": "^[A-Za-z0-9 ,.()-]*$",
             "type": "string",
-            "description": "Registration Address State"
+            "description": "Registration Address State. Allowed characters: A-Z, a-z, 0-9, spaces, commas (,), periods (.), parentheses, and hyphens (-)."
           },
           "registration_address_postcode": {
             "maxLength": 10,
