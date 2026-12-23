@@ -68,16 +68,6 @@
               }
             }
           },
-          "405": {
-            "description": "Method Not Allowed",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorRespVo"
-                }
-              }
-            }
-          },
           "400": {
             "description": "Invalid Parameter",
             "content": {
@@ -93,12 +83,37 @@
               }
             }
           },
+          "405": {
+            "description": "Method Not Allowed",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorRespVo"
+                }
+              }
+            }
+          },
           "200": {
             "description": "Operation Successful",
             "content": {
               "*/*": {
                 "schema": {
                   "$ref": "#/components/schemas/TransferDetailsRespVo"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden (No Permission)",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
                 }
               }
             }
@@ -120,21 +135,6 @@
           },
           "404": {
             "description": "Not Found",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden (No Permission)",
             "content": {
               "application/json": {
                 "example": {
@@ -219,16 +219,6 @@
               }
             }
           },
-          "405": {
-            "description": "Method Not Allowed",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorRespVo"
-                }
-              }
-            }
-          },
           "400": {
             "description": "Invalid Parameter",
             "content": {
@@ -244,12 +234,37 @@
               }
             }
           },
+          "405": {
+            "description": "Method Not Allowed",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorRespVo"
+                }
+              }
+            }
+          },
           "200": {
             "description": "Operation Successful",
             "content": {
               "*/*": {
                 "schema": {
                   "$ref": "#/components/schemas/RecipientDetailsRespVo"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden (No Permission)",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
                 }
               }
             }
@@ -271,21 +286,6 @@
           },
           "404": {
             "description": "Not Found",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden (No Permission)",
             "content": {
               "application/json": {
                 "example": {
@@ -350,16 +350,6 @@
               }
             }
           },
-          "405": {
-            "description": "Method Not Allowed",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorRespVo"
-                }
-              }
-            }
-          },
           "400": {
             "description": "Invalid Parameter",
             "content": {
@@ -375,12 +365,37 @@
               }
             }
           },
+          "405": {
+            "description": "Method Not Allowed",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorRespVo"
+                }
+              }
+            }
+          },
           "200": {
             "description": "Operation Successful",
             "content": {
               "*/*": {
                 "schema": {
                   "$ref": "#/components/schemas/AjaxResult"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden (No Permission)",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
                 }
               }
             }
@@ -402,21 +417,6 @@
           },
           "404": {
             "description": "Not Found",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden (No Permission)",
             "content": {
               "application/json": {
                 "example": {
@@ -483,16 +483,6 @@
               }
             }
           },
-          "405": {
-            "description": "Method Not Allowed",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorRespVo"
-                }
-              }
-            }
-          },
           "400": {
             "description": "Invalid Parameter",
             "content": {
@@ -508,12 +498,37 @@
               }
             }
           },
+          "405": {
+            "description": "Method Not Allowed",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorRespVo"
+                }
+              }
+            }
+          },
           "200": {
             "description": "Operation Successful",
             "content": {
               "*/*": {
                 "schema": {
                   "$ref": "#/components/schemas/RecipientDetailsRespVo"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden (No Permission)",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
                 }
               }
             }
@@ -535,21 +550,6 @@
           },
           "404": {
             "description": "Not Found",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden (No Permission)",
             "content": {
               "application/json": {
                 "example": {
@@ -616,16 +616,6 @@
               }
             }
           },
-          "405": {
-            "description": "Method Not Allowed",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorRespVo"
-                }
-              }
-            }
-          },
           "400": {
             "description": "Invalid Parameter",
             "content": {
@@ -641,12 +631,37 @@
               }
             }
           },
+          "405": {
+            "description": "Method Not Allowed",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorRespVo"
+                }
+              }
+            }
+          },
           "200": {
             "description": "Operation Successful",
             "content": {
               "*/*": {
                 "schema": {
                   "$ref": "#/components/schemas/ExchangeRecordsRespVo"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden (No Permission)",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
                 }
               }
             }
@@ -668,21 +683,6 @@
           },
           "404": {
             "description": "Not Found",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden (No Permission)",
             "content": {
               "application/json": {
                 "example": {
@@ -749,16 +749,6 @@
               }
             }
           },
-          "405": {
-            "description": "Method Not Allowed",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorRespVo"
-                }
-              }
-            }
-          },
           "400": {
             "description": "Invalid Parameter",
             "content": {
@@ -774,12 +764,37 @@
               }
             }
           },
+          "405": {
+            "description": "Method Not Allowed",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorRespVo"
+                }
+              }
+            }
+          },
           "200": {
             "description": "Operation Successful",
             "content": {
               "application/json": {
                 "schema": {
                   "$ref": "#/components/schemas/PayoutFeeQuoteRespVo"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden (No Permission)",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
                 }
               }
             }
@@ -801,21 +816,6 @@
           },
           "404": {
             "description": "Not Found",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden (No Permission)",
             "content": {
               "application/json": {
                 "example": {
@@ -912,16 +912,6 @@
               }
             }
           },
-          "405": {
-            "description": "Method Not Allowed",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorRespVo"
-                }
-              }
-            }
-          },
           "400": {
             "description": "Invalid Parameter",
             "content": {
@@ -937,12 +927,37 @@
               }
             }
           },
+          "405": {
+            "description": "Method Not Allowed",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorRespVo"
+                }
+              }
+            }
+          },
           "200": {
             "description": "Operation Successful",
             "content": {
               "*/*": {
                 "schema": {
                   "$ref": "#/components/schemas/FileRespVo"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden (No Permission)",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
                 }
               }
             }
@@ -964,21 +979,6 @@
           },
           "404": {
             "description": "Not Found",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden (No Permission)",
             "content": {
               "application/json": {
                 "example": {
@@ -1045,16 +1045,6 @@
               }
             }
           },
-          "405": {
-            "description": "Method Not Allowed",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorRespVo"
-                }
-              }
-            }
-          },
           "400": {
             "description": "Invalid Parameter",
             "content": {
@@ -1070,12 +1060,37 @@
               }
             }
           },
+          "405": {
+            "description": "Method Not Allowed",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorRespVo"
+                }
+              }
+            }
+          },
           "200": {
             "description": "Operation Successful",
             "content": {
               "*/*": {
                 "schema": {
                   "$ref": "#/components/schemas/DepositDetailsRespVo"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden (No Permission)",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
                 }
               }
             }
@@ -1116,21 +1131,6 @@
               "*/*": {
                 "schema": {
                   "$ref": "#/components/schemas/DepositDetailsRespVo"
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden (No Permission)",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
                 }
               }
             }
@@ -1196,16 +1196,6 @@
               }
             }
           },
-          "405": {
-            "description": "Method Not Allowed",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorRespVo"
-                }
-              }
-            }
-          },
           "400": {
             "description": "Invalid Parameter",
             "content": {
@@ -1221,12 +1211,37 @@
               }
             }
           },
+          "405": {
+            "description": "Method Not Allowed",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorRespVo"
+                }
+              }
+            }
+          },
           "200": {
             "description": "Operation Successful",
             "content": {
               "*/*": {
                 "schema": {
                   "$ref": "#/components/schemas/CustomerDetailsRespVo"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden (No Permission)",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
                 }
               }
             }
@@ -1248,21 +1263,6 @@
           },
           "404": {
             "description": "Not Found",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden (No Permission)",
             "content": {
               "application/json": {
                 "example": {
@@ -1327,16 +1327,6 @@
               }
             }
           },
-          "405": {
-            "description": "Method Not Allowed",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorRespVo"
-                }
-              }
-            }
-          },
           "400": {
             "description": "Invalid Parameter",
             "content": {
@@ -1352,12 +1342,37 @@
               }
             }
           },
+          "405": {
+            "description": "Method Not Allowed",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorRespVo"
+                }
+              }
+            }
+          },
           "200": {
             "description": "Operation Successful",
             "content": {
               "*/*": {
                 "schema": {
                   "$ref": "#/components/schemas/AjaxResult"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden (No Permission)",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
                 }
               }
             }
@@ -1379,21 +1394,6 @@
           },
           "404": {
             "description": "Not Found",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden (No Permission)",
             "content": {
               "application/json": {
                 "example": {
@@ -1460,16 +1460,6 @@
               }
             }
           },
-          "405": {
-            "description": "Method Not Allowed",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorRespVo"
-                }
-              }
-            }
-          },
           "400": {
             "description": "Invalid Parameter",
             "content": {
@@ -1485,12 +1475,37 @@
               }
             }
           },
+          "405": {
+            "description": "Method Not Allowed",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorRespVo"
+                }
+              }
+            }
+          },
           "200": {
             "description": "Operation Successful",
             "content": {
               "*/*": {
                 "schema": {
                   "$ref": "#/components/schemas/CustomerDetailsRespVo"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden (No Permission)",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
                 }
               }
             }
@@ -1512,21 +1527,6 @@
           },
           "404": {
             "description": "Not Found",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden (No Permission)",
             "content": {
               "application/json": {
                 "example": {
@@ -1576,8 +1576,8 @@
               }
             }
           },
-          "405": {
-            "description": "Method Not Allowed",
+          "400": {
+            "description": "Bad Request",
             "content": {
               "*/*": {
                 "schema": {
@@ -1586,8 +1586,8 @@
               }
             }
           },
-          "400": {
-            "description": "Bad Request",
+          "405": {
+            "description": "Method Not Allowed",
             "content": {
               "*/*": {
                 "schema": {
@@ -1649,16 +1649,6 @@
               }
             }
           },
-          "405": {
-            "description": "Method Not Allowed",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorRespVo"
-                }
-              }
-            }
-          },
           "400": {
             "description": "Invalid Parameter",
             "content": {
@@ -1674,6 +1664,16 @@
               }
             }
           },
+          "405": {
+            "description": "Method Not Allowed",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorRespVo"
+                }
+              }
+            }
+          },
           "200": {
             "description": "Operation Successful",
             "content": {
@@ -1683,6 +1683,21 @@
                   "items": {
                     "$ref": "#/components/schemas/WalletRespVo"
                   }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden (No Permission)",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
                 }
               }
             }
@@ -1704,21 +1719,6 @@
           },
           "404": {
             "description": "Not Found",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden (No Permission)",
             "content": {
               "application/json": {
                 "example": {
@@ -1798,16 +1798,6 @@
               }
             }
           },
-          "405": {
-            "description": "Method Not Allowed",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorRespVo"
-                }
-              }
-            }
-          },
           "400": {
             "description": "Invalid Parameter",
             "content": {
@@ -1823,12 +1813,37 @@
               }
             }
           },
+          "405": {
+            "description": "Method Not Allowed",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorRespVo"
+                }
+              }
+            }
+          },
           "200": {
             "description": "Operation Successful",
             "content": {
               "*/*": {
                 "schema": {
                   "$ref": "#/components/schemas/PageRespVoTransactionType"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden (No Permission)",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
                 }
               }
             }
@@ -1850,21 +1865,6 @@
           },
           "404": {
             "description": "Not Found",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden (No Permission)",
             "content": {
               "application/json": {
                 "example": {
@@ -1945,16 +1945,6 @@
               }
             }
           },
-          "405": {
-            "description": "Method Not Allowed",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorRespVo"
-                }
-              }
-            }
-          },
           "400": {
             "description": "Invalid Parameter",
             "content": {
@@ -1970,6 +1960,16 @@
               }
             }
           },
+          "405": {
+            "description": "Method Not Allowed",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorRespVo"
+                }
+              }
+            }
+          },
           "200": {
             "description": "Operation Successful",
             "content": {
@@ -1980,6 +1980,21 @@
                     "type": "string",
                     "format": "byte"
                   }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden (No Permission)",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
                 }
               }
             }
@@ -2001,21 +2016,6 @@
           },
           "404": {
             "description": "Not Found",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden (No Permission)",
             "content": {
               "application/json": {
                 "example": {
@@ -2090,16 +2090,6 @@
               }
             }
           },
-          "405": {
-            "description": "Method Not Allowed",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorRespVo"
-                }
-              }
-            }
-          },
           "400": {
             "description": "Invalid Parameter",
             "content": {
@@ -2115,12 +2105,37 @@
               }
             }
           },
+          "405": {
+            "description": "Method Not Allowed",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorRespVo"
+                }
+              }
+            }
+          },
           "200": {
             "description": "Operation Successful",
             "content": {
               "*/*": {
                 "schema": {
                   "$ref": "#/components/schemas/TransferDetailsRespVo"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden (No Permission)",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
                 }
               }
             }
@@ -2142,21 +2157,6 @@
           },
           "404": {
             "description": "Not Found",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden (No Permission)",
             "content": {
               "application/json": {
                 "example": {
@@ -2229,16 +2229,6 @@
               }
             }
           },
-          "405": {
-            "description": "Method Not Allowed",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorRespVo"
-                }
-              }
-            }
-          },
           "400": {
             "description": "Invalid Parameter",
             "content": {
@@ -2254,12 +2244,37 @@
               }
             }
           },
+          "405": {
+            "description": "Method Not Allowed",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorRespVo"
+                }
+              }
+            }
+          },
           "200": {
             "description": "Operation Successful",
             "content": {
               "*/*": {
                 "schema": {
                   "$ref": "#/components/schemas/ReturnDetailsRespVo"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden (No Permission)",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
                 }
               }
             }
@@ -2281,21 +2296,6 @@
           },
           "404": {
             "description": "Not Found",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden (No Permission)",
             "content": {
               "application/json": {
                 "example": {
@@ -2370,16 +2370,6 @@
               }
             }
           },
-          "405": {
-            "description": "Method Not Allowed",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorRespVo"
-                }
-              }
-            }
-          },
           "400": {
             "description": "Invalid Parameter",
             "content": {
@@ -2395,12 +2385,37 @@
               }
             }
           },
+          "405": {
+            "description": "Method Not Allowed",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorRespVo"
+                }
+              }
+            }
+          },
           "200": {
             "description": "Operation Successful",
             "content": {
               "*/*": {
                 "schema": {
                   "$ref": "#/components/schemas/DepositDetailsRespVo"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden (No Permission)",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
                 }
               }
             }
@@ -2422,21 +2437,6 @@
           },
           "404": {
             "description": "Not Found",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden (No Permission)",
             "content": {
               "application/json": {
                 "example": {
@@ -2511,16 +2511,6 @@
               }
             }
           },
-          "405": {
-            "description": "Method Not Allowed",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorRespVo"
-                }
-              }
-            }
-          },
           "400": {
             "description": "Invalid Parameter",
             "content": {
@@ -2536,12 +2526,37 @@
               }
             }
           },
+          "405": {
+            "description": "Method Not Allowed",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorRespVo"
+                }
+              }
+            }
+          },
           "200": {
             "description": "Operation Successful",
             "content": {
               "*/*": {
                 "schema": {
                   "$ref": "#/components/schemas/RecipientDetailsRespVo"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden (No Permission)",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
                 }
               }
             }
@@ -2563,21 +2578,6 @@
           },
           "404": {
             "description": "Not Found",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden (No Permission)",
             "content": {
               "application/json": {
                 "example": {
@@ -2642,16 +2642,6 @@
               }
             }
           },
-          "405": {
-            "description": "Method Not Allowed",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorRespVo"
-                }
-              }
-            }
-          },
           "400": {
             "description": "Invalid Parameter",
             "content": {
@@ -2667,8 +2657,33 @@
               }
             }
           },
+          "405": {
+            "description": "Method Not Allowed",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorRespVo"
+                }
+              }
+            }
+          },
           "200": {
             "description": "Operation Successful"
+          },
+          "403": {
+            "description": "Forbidden (No Permission)",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
+                }
+              }
+            }
           },
           "401": {
             "description": "Unauthorized",
@@ -2687,21 +2702,6 @@
           },
           "404": {
             "description": "Not Found",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden (No Permission)",
             "content": {
               "application/json": {
                 "example": {
@@ -2776,16 +2776,6 @@
               }
             }
           },
-          "405": {
-            "description": "Method Not Allowed",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorRespVo"
-                }
-              }
-            }
-          },
           "400": {
             "description": "Invalid Parameter",
             "content": {
@@ -2801,12 +2791,37 @@
               }
             }
           },
+          "405": {
+            "description": "Method Not Allowed",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorRespVo"
+                }
+              }
+            }
+          },
           "200": {
             "description": "Operation Successful",
             "content": {
               "*/*": {
                 "schema": {
                   "$ref": "#/components/schemas/CustomerDetailsRespVo"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden (No Permission)",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
                 }
               }
             }
@@ -2828,21 +2843,6 @@
           },
           "404": {
             "description": "Not Found",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden (No Permission)",
             "content": {
               "application/json": {
                 "example": {
@@ -2899,16 +2899,6 @@
               }
             }
           },
-          "405": {
-            "description": "Method Not Allowed",
-            "content": {
-              "*/*": {
-                "schema": {
-                  "$ref": "#/components/schemas/ErrorRespVo"
-                }
-              }
-            }
-          },
           "400": {
             "description": "Invalid Parameter",
             "content": {
@@ -2924,6 +2914,16 @@
               }
             }
           },
+          "405": {
+            "description": "Method Not Allowed",
+            "content": {
+              "*/*": {
+                "schema": {
+                  "$ref": "#/components/schemas/ErrorRespVo"
+                }
+              }
+            }
+          },
           "200": {
             "description": "Operation Successful",
             "content": {
@@ -2933,6 +2933,21 @@
                   "items": {
                     "$ref": "#/components/schemas/BalanceRespVo"
                   }
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Forbidden (No Permission)",
+            "content": {
+              "application/json": {
+                "example": {
+                  "errors": [
+                    {
+                      "detail": "<string>",
+                      "code": "<string>"
+                    }
+                  ]
                 }
               }
             }
@@ -2954,21 +2969,6 @@
           },
           "404": {
             "description": "Not Found",
-            "content": {
-              "application/json": {
-                "example": {
-                  "errors": [
-                    {
-                      "detail": "<string>",
-                      "code": "<string>"
-                    }
-                  ]
-                }
-              }
-            }
-          },
-          "403": {
-            "description": "Forbidden (No Permission)",
             "content": {
               "application/json": {
                 "example": {
@@ -3246,6 +3246,7 @@
         "required": [
           "business_identifier_country_code",
           "business_identifier_number",
+          "business_identifier_start_date",
           "business_identifier_type",
           "business_name_english",
           "business_type"
@@ -3291,6 +3292,11 @@
             "type": "string",
             "description": "Issuing Country",
             "example": "US"
+          },
+          "business_identifier_start_date": {
+            "type": "string",
+            "description": "Start Date",
+            "format": "date-time"
           }
         },
         "description": "Company Details Section"
@@ -4876,6 +4882,7 @@
         "required": [
           "business_identifier_country_code",
           "business_identifier_number",
+          "business_identifier_start_date",
           "business_identifier_type",
           "business_name_english",
           "business_type"
